@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Weather Result</title>
+
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+
+  <% if (typeof error !== "undefined") { %>
+
+    <div class="container">
+      <h1><%= error %></h1>
+    </div>
+
+  <% } else { %>
+
+    <div class="container">
+
+      <h1>Weather in <%= city %></h1>
+
+      <div class="weather-card">
+
+        <h2><%= temperature %>°C</h2>
+
+        <p>Wind Speed: <%= windspeed %> km/h</p>
+
+        <p>Time: <%= time %></p>
+
+        <p>Weather Code: <%= weathercode %></p>
+
+      </div>
+
+      <a href="/" class="back-btn">
+        Search Another City
+      </a>
+
+    </div>
+
+  <% } %>
+
+</body>
+</html>
